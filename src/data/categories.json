@@ -1,0 +1,6 @@
+[
+  { "id": "1", "name": "beauty", "productCount": 5 },
+  { "id": "2", "name": "fragrances", "productCount": 5 },
+  { "id": "3", "name": "furniture", "productCount": 3 },
+  { "id": "4", "name": "groceries", "productCount": 13 }
+]

@@ -1,0 +1,18 @@
+{
+  "visitors": [
+    { "month": "January", "desktop": 186, "mobile": 80 },
+    { "month": "February", "desktop": 305, "mobile": 200 },
+    { "month": "March", "desktop": 237, "mobile": 120 },
+    { "month": "April", "desktop": 273, "mobile": 190 },
+    { "month": "May", "desktop": 209, "mobile": 130 },
+    { "month": "June", "desktop": 314, "mobile": 140 }
+  ],
+  "revenue": [
+    { "month": "January", "total": 1860, "successful": 800 },
+    { "month": "February", "total": 3050, "successful": 2000 },
+    { "month": "March", "total": 2370, "successful": 1200 },
+    { "month": "April", "total": 1730, "successful": 1000 },
+    { "month": "May", "total": 2090, "successful": 1300 },
+    { "month": "June", "total": 2140, "successful": 1400 }
+  ]
+}
